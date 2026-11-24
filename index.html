@@ -885,11 +885,11 @@ footer{background:#050505;border-top:3px solid var(--gold);padding:72px 0 28px}
 aside{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg2);border-left:1px solid var(--gold);z-index:100;transform:translateX(100%);transition:.3s;display:none;flex-direction:column}
 aside.on{transform:none;display:flex}
 /* Cart drawer + overlay + modals must sit ABOVE the fixed header (z-index 999999) so the X / Checkout are never covered */
+#mstcCookieBar{z-index:999998!important}
 #ov.ov{z-index:1000000!important}
 #drawer{z-index:1000001!important}
 #policyModal{z-index:1000002!important}
 .toast{z-index:1000003!important}
-#mstcCookieBar{z-index:1000002!important}
 aside .h{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line)}
 aside .h h3{font-size:28px}
 aside .h button{background:none;border:0;font-size:30px;line-height:1}
@@ -907,7 +907,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
 .ft .btn{width:100%;text-align:center;border-width:2px}
 .ft p{font-size:12px;color:var(--mute);margin-bottom:14px}
 .free{font-size:12px;color:var(--gold);margin-bottom:10px;font-weight:600}
-.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,100px);background:var(--gold);color:#0a0a0a;padding:14px 24px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;z-index:120;transition:.3s}
+.toast{position:fixed;left:50%;top:84px;bottom:auto;transform:translate(-50%,-160px);background:var(--gold);color:#0a0a0a;padding:12px 22px;border-radius:8px;box-shadow:0 12px 32px rgba(0,0,0,.5);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;z-index:120;transition:.3s}
 .toast.on{transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
@@ -1448,6 +1448,22 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
     text-transform: uppercase !important;
     line-height: 1 !important;
   }
+  @media (max-width: 560px) {
+    #mstc-standalone-wrapper .drop,
+    .drop {
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      gap: 10px !important;
+      padding: 14px 16px !important;
+      max-width: 100% !important;
+    }
+    #mstc-standalone-wrapper .drop .t,
+    .drop .t {
+      width: 100% !important;
+      justify-content: space-between !important;
+      gap: 8px !important;
+    }
+  }
 
   /* 4. LOCATIONS & STOCKISTS */
   .loc-grid {
@@ -1933,12 +1949,16 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
       height: 32px !important;
     }
     #mstc-standalone-wrapper header nav {
+      flex: 1 !important;
+      min-width: 0 !important;
       overflow-x: auto !important;
       -webkit-overflow-scrolling: touch !important;
       white-space: nowrap !important;
       gap: 12px !important;
-      padding: 4px 0 !important;
+      padding: 4px 18px 4px 0 !important;
       scrollbar-width: none !important;
+      -webkit-mask-image: linear-gradient(to right, #000 84%, transparent 100%) !important;
+      mask-image: linear-gradient(to right, #000 84%, transparent 100%) !important;
     }
     #mstc-standalone-wrapper header nav::-webkit-scrollbar {
       display: none !important;
@@ -2585,7 +2605,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
 </div>
 
 <!-- 1 ANNOUNCEMENT -->
-<div class="ann" role="region" aria-label="Announcement"><span>🎄 10% Xmas Sale Live Now</span><span>🐾 10% to Cat Charities</span><span>Free UK Shipping £25+</span></div>
+<div class="ann" role="region" aria-label="Announcement"><span>10% Xmas Sale Live Now</span><span>10% to Cat Charities</span><span>Free UK Shipping £25+</span></div>
 
 <!-- 2 HEADER -->
 <header>
@@ -2613,7 +2633,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
         Watch Brand Story
       </button>
     </div>
-    <div class="drop" aria-live="off"><span class="l">Drop closes in</span>
+    <div class="drop" aria-live="off"><span class="l">Xmas Dispatch Cutoff</span>
       <div class="t"><div><b id="dd">00</b><small>Days</small></div><div><b id="dh">00</b><small>Hrs</small></div><div><b id="dm">00</b><small>Min</small></div><div><b id="ds">00</b><small>Sec</small></div></div></div>
   </div>
   <div class="photo">
@@ -2645,7 +2665,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
   <div class="eyebrow" id="collection">The Collection</div><h2>New &amp; Classic Editions.</h2>
   <p class="lead">Limited stock remaining. Pick your size, add to bag.</p>
   <div class="xmas-charity-banner">
-    <strong>🎄 10% Xmas Sale + 10% to Cat Charities</strong>
+    <strong>10% Xmas Sale + 10% to Cat Charities</strong>
     <span>New Collection (Ancient Egypt &amp; Street Cat) &amp; Classic Old Collection, all in limited stock.</span>
   </div>
   <div class="grid" id="grid"></div>
@@ -3107,12 +3127,12 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
       <!-- Location 2: UK Design Atelier -->
       <article class="loc-card">
         <div class="loc-img">
-          <img src="assets/lifestyle_artist_studio_palette.jpg" alt="Mo360 UK Design Studio" loading="eager">
+          <img src="assets/lifestyle_artist_studio_palette.jpg" alt="Mo360 Immersive Studio UK Design Studio" loading="eager">
           <span class="loc-badge">DESIGN &amp; DISPATCH</span>
         </div>
         <div class="loc-bd">
           <div class="loc-top">
-            <h3>Mo360 &amp; PrintCraft 360</h3>
+            <h3>Mo360 Immersive Studio &amp; PrintCraft 360</h3>
             <span class="loc-city">United Kingdom</span>
           </div>
           <p class="loc-text">Our UK creative design studio, international fulfillment hub, and cat rescue charity coordinator. Direct dispatch across the UK and worldwide, with 10% veterinary medical donations disbursed every month.</p>
@@ -3146,9 +3166,9 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
           <div class="c-box">
             <div class="c-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
             <div>
-              <b>Direct Studio Inbox</b>
+              <b>Direct Studio Inbox &amp; UK Phone</b>
               <a href="mailto:info@mo360immersivestudio.co.uk">info@mo360immersivestudio.co.uk</a>
-              <span>Average response time under 4 hours</span>
+              <span>UK Studio Line: <a href="tel:+447568668918" style="color:inherit;text-decoration:underline;">+44 7568 668918</a> · Mon to Fri, 09:00 to 17:00 GMT</span>
             </div>
           </div>
 
@@ -3165,7 +3185,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
             <div class="c-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
             <div>
               <b>Boutique &amp; Dispatch Locations</b>
-              <p>The Qaaf Store (Cairo) • Mo360 Studio (UK)</p>
+              <p>The Qaaf Store (Cairo) • Mo360 Immersive Studio (Plymouth PL4 6PA, UK)</p>
               <span>Worldwide shipping with zero customs fees to UK/EU</span>
             </div>
           </div>
@@ -3233,7 +3253,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
   <!-- 1. INFINITE DYNAMIC MARQUEE TAPE -->
   <div class="mstc-ticker-wrap">
     <div class="mstc-ticker-track">
-      <span class="mstc-ticker-item">🐾 10% OF EVERY PAIR FUNDS DIRECT STREET CAT RESCUE</span>
+      <span class="mstc-ticker-item">10% OF EVERY PAIR FUNDS DIRECT STREET CAT RESCUE</span>
       <span class="mstc-ticker-sep">•</span>
       <span class="mstc-ticker-item">ZERO PLASTIC RECYCLED KRAFT PACKAGING</span>
       <span class="mstc-ticker-sep">•</span>
@@ -3243,7 +3263,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
       <span class="mstc-ticker-sep">•</span>
       <span class="mstc-ticker-item">BATCH 01 LIMITED ARCHIVE VAULT</span>
       <span class="mstc-ticker-sep">•</span>
-      <span class="mstc-ticker-item">🐾 10% OF EVERY PAIR FUNDS DIRECT STREET CAT RESCUE</span>
+      <span class="mstc-ticker-item">10% OF EVERY PAIR FUNDS DIRECT STREET CAT RESCUE</span>
       <span class="mstc-ticker-sep">•</span>
       <span class="mstc-ticker-item">ZERO PLASTIC RECYCLED KRAFT PACKAGING</span>
       <span class="mstc-ticker-sep">•</span>
@@ -3335,7 +3355,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
         <ul class="f-links">
           <li><a href="#mission">10% Direct Vet Medical Fund</a></li>
           <li><a href="#locations">The Qaaf Boutique (Cairo Flagship)</a></li>
-          <li><a href="#locations">Mo360 UK Design Atelier</a></li>
+          <li><a href="#locations">Mo360 Immersive Studio UK Atelier</a></li>
           <li><a href="#craft">200N Heavyweight Combed Cotton</a></li>
           <li><a href="#craft">Zero-Plastic Kraft Packaging</a></li>
           <li><a href="#instagram">Community Collector Wall</a></li>
@@ -3363,7 +3383,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
     <div class="f-bottom-bar">
       <div class="f-bottom-left">
         <div class="f-bottom-motto">
-          <span class="f-paw">🐾</span>
+          <span class="f-paw" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px;color:var(--gold)"><path d="M12 2a2 2 0 100 4 2 2 0 000-4zM7 5a2 2 0 100 4 2 2 0 000-4zM17 5a2 2 0 100 4 2 2 0 000-4zM4.5 10a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM19.5 10a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM12 9c-3 0-6 2.5-6 6 0 2.2 1.8 4 4 4 1 0 1.5-.5 2-.5s1 .5 2 .5c2.2 0 4-1.8 4-4 0-3.5-3-6-6-6z"/></svg></span>
           <span class="handwrite">"Cats take long naps, but they always come back."</span>
         </div>
         <p class="f-bottom-copy">
@@ -3565,10 +3585,21 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCart()});
 let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2200)}window.mstcShowToast=toast;
 render();
 
-/* Countdown : resets to a rolling 9 days from first visit */
-let end=+localStorage.getItem("mstc_end");if(!end||end<Date.now()){end=Date.now()+9*864e5;localStorage.setItem("mstc_end",end)}
-function tick(){let d=Math.max(0,end-Date.now());const f=(n)=>String(n).padStart(2,"0");
-  $("#dd").textContent=f(Math.floor(d/864e5));$("#dh").textContent=f(Math.floor(d/36e5)%24);$("#dm").textContent=f(Math.floor(d/6e4)%60);$("#ds").textContent=f(Math.floor(d/1e3)%60)}
+/* Countdown: Fixed UK Christmas Royal Mail 48 last-order dispatch cutoff (18 Dec 2026 14:00 GMT) - no fake rolling resets */
+const end = Date.UTC(2026, 11, 18, 14, 0, 0);
+function tick(){
+  const d = Math.max(0, end - Date.now());
+  const dropEl = document.querySelector(".drop");
+  if (d <= 0) {
+    if (dropEl) dropEl.innerHTML = '<span class="l">Batch 01 · In Stock for UK Dispatch (Royal Mail 48)</span>';
+    return;
+  }
+  const f = (n) => String(n).padStart(2, "0");
+  $("#dd").textContent = f(Math.floor(d / 864e5));
+  $("#dh").textContent = f(Math.floor(d / 36e5) % 24);
+  $("#dm").textContent = f(Math.floor(d / 6e4) % 60);
+  $("#ds").textContent = f(Math.floor(d / 1e3) % 60);
+}
 tick();setInterval(tick,1000);
 
 /* Anatomy */
