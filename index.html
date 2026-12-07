@@ -2271,6 +2271,34 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
       }
     },
     {
+      "@type": "OfferShippingDetails",
+      "@id": "https://mustsavethecat.co.uk/#shipping-details-standard",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "4.99",
+        "currency": "GBP"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "GB"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 1,
+          "unitCode": "d"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 2,
+          "maxValue": 4,
+          "unitCode": "d"
+        }
+      }
+    },
+    {
       "@type": "Product",
       "@id": "https://mustsavethecat.co.uk/#product-pharaoh-hieroglyphs",
       "name": "Must Save The Cat Pharaoh Hieroglyphs Unisex Art Socks",
@@ -2298,7 +2326,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
           "@id": "https://mustsavethecat.co.uk/#return-policy"
         },
         "shippingDetails": {
-          "@id": "https://mustsavethecat.co.uk/#shipping-details"
+          "@id": "https://mustsavethecat.co.uk/#shipping-details-standard"
         }
       }
     },
@@ -2330,7 +2358,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
           "@id": "https://mustsavethecat.co.uk/#return-policy"
         },
         "shippingDetails": {
-          "@id": "https://mustsavethecat.co.uk/#shipping-details"
+          "@id": "https://mustsavethecat.co.uk/#shipping-details-standard"
         }
       }
     },
@@ -2362,7 +2390,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
           "@id": "https://mustsavethecat.co.uk/#return-policy"
         },
         "shippingDetails": {
-          "@id": "https://mustsavethecat.co.uk/#shipping-details"
+          "@id": "https://mustsavethecat.co.uk/#shipping-details-standard"
         }
       }
     },
@@ -2394,7 +2422,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
           "@id": "https://mustsavethecat.co.uk/#return-policy"
         },
         "shippingDetails": {
-          "@id": "https://mustsavethecat.co.uk/#shipping-details"
+          "@id": "https://mustsavethecat.co.uk/#shipping-details-standard"
         }
       }
     },
@@ -2426,7 +2454,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
           "@id": "https://mustsavethecat.co.uk/#return-policy"
         },
         "shippingDetails": {
-          "@id": "https://mustsavethecat.co.uk/#shipping-details"
+          "@id": "https://mustsavethecat.co.uk/#shipping-details-standard"
         }
       }
     },
@@ -2458,7 +2486,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
           "@id": "https://mustsavethecat.co.uk/#return-policy"
         },
         "shippingDetails": {
-          "@id": "https://mustsavethecat.co.uk/#shipping-details"
+          "@id": "https://mustsavethecat.co.uk/#shipping-details-standard"
         }
       }
     },
@@ -2490,7 +2518,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
           "@id": "https://mustsavethecat.co.uk/#return-policy"
         },
         "shippingDetails": {
-          "@id": "https://mustsavethecat.co.uk/#shipping-details"
+          "@id": "https://mustsavethecat.co.uk/#shipping-details-standard"
         }
       }
     },
@@ -2605,8 +2633,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
 </div>
 
 <!-- 1 ANNOUNCEMENT -->
-<div class="ann" role="region" aria-label="Announcement"><span class="bf-only" data-bf-end="2026-12-01T00:00:00Z">Black Friday: 20% off everything until Mon 30 Nov, applied at checkout</span><span>10% to UK Cat Rescue</span><span>Free UK Shipping £25+</span></div>
-<script>(function(){var e=document.querySelectorAll("[data-bf-end]");for(var i=0;i<e.length;i++){if(Date.now()>Date.parse(e[i].getAttribute("data-bf-end")))e[i].remove();}})();</script>
+<div class="ann" role="region" aria-label="Announcement"><span>Order by 18 December for Christmas delivery, Royal Mail 48.</span><span>10% to UK Cat Rescue</span><span>Free UK Shipping £25+</span></div>
 
 <!-- 2 HEADER -->
 <header>
@@ -2614,7 +2641,7 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
   <a href="#top" class="logo" aria-label="Must Save The Cat : Home">
     <img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="Must Save The Cat logo">
   </a>
-  <nav aria-label="Primary"><a href="#shop">Shop</a><a href="#xmas-bundles">Gift Packs</a><a href="#craft">Craft</a><a href="#mission">Mission</a><a href="#sizing">Sizing</a><a href="#instagram">Feed</a><a href="#reviews">Our Promise</a><a href="#faq">FAQ</a></nav>
+  <nav aria-label="Primary"><a href="#shop">Shop</a><a href="#xmas-bundles">Gift Packs</a><a href="#craft">Craft</a><a href="#mission">Mission</a><a href="#sizing">Sizing</a><a href="#reviews">Our Promise</a><a href="#faq">FAQ</a></nav>
   <button class="bagbtn" id="openBag" aria-label="Open bag">Bag <i id="count">0</i></button>
 </div>
 </header>
@@ -2767,225 +2794,6 @@ aside .h button{background:none;border:0;font-size:30px;line-height:1}
     </tbody></table></div>
   <p class="note">Every Must Save The Cat edition is knitted on 200-needle combed cotton with adaptive arch stretch for a comfortable unisex One Size fit.</p>
 </div></section>
-
-
-<!-- INSTAGRAM POSTS FEED EMBED -->
-  <section class="ig-section" id="instagram">
-    <div class="wrap">
-      
-      <!-- Section Title & Instagram Handle -->
-      <div class="ig-header-row">
-        <div>
-          <div class="eyebrow" style="display:flex;align-items:center;gap:8px">
-            <span>Official Social Channel</span>
-            <span class="handwrite" style="color:var(--gold);font-size:22px">@mstcclub</span>
-          </div>
-          <h2>Live From Instagram</h2>
-          <p class="lead">Behind the scenes: our designs, 200N combed cotton knitting and zero-plastic kraft packaging.</p>
-        </div>
-        <div>
-          <a class="ig-follow-link" href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            Follow @mstcclub
-          </a>
-        </div>
-      </div>
-
-      <!-- Verified Studio Profile Bar -->
-      <div class="ig-profile-card">
-        <div class="ig-profile-info">
-          <div class="ig-profile-avatar">
-            <img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="MSTC Official Badge">
-          </div>
-          <div class="ig-profile-meta">
-            <h3><a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener">mstcclub</a></h3>
-            <p>Must Save The Cat · Heavyweight 200N combed cotton helping save UK cats</p>
-          </div>
-        </div>
-        <div class="ig-profile-badges">
-          <div class="ig-badge-item">
-            <b>7 Editions</b>
-            <span>Batch 01 Capsule</span>
-          </div>
-          <div class="ig-badge-item">
-            <b>10% Direct</b>
-            <span>Vet Rescue Fund</span>
-          </div>
-          <div class="ig-badge-item">
-            <b>100% Kraft</b>
-            <span>Zero Plastic</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Feed Container: Injected dynamically by MSTC_INSTAGRAM_FEED or fallback -->
-      <div class="ig-grid" id="mstc-instagram-feed">
-        
-        <!-- Post Card 1: Cairo Rescue Kitten Sleep -->
-        <article class="ig-card">
-          <div class="ig-card-header">
-            <div class="ig-card-author">
-              <img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="mstcclub" class="ig-card-author-avatar">
-              <div class="ig-card-author-text">
-                <span>mstcclub</span>
-                <small>Cairo, Egypt</small>
-              </div>
-            </div>
-            <span class="ig-card-tag">Rescue Field</span>
-          </div>
-          <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-image-box">
-            <img src="assets/shoot_15_watermelon_and_sunset_grass_nap.png" alt="Rescue kitten sleeping peacefully on grass with MSTC socks" loading="lazy">
-          </a>
-          <div class="ig-card-body">
-            <p class="ig-caption">
-              <b>mstcclub</b>Sunny garden nap with Batch 01. 10% of every order goes to UK cat rescue.
-              <span class="tags">#MustSaveTheCat #UKCatRescue #Batch01 #EgyptianCats #AnimalRescue</span>
-            </p>
-            <div class="ig-card-footer">
-              <span class="ig-card-date">Verified Field Photo</span>
-              <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-view-link">View Post ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Post Card 2: Handcrafted Kraft Packaging -->
-        <article class="ig-card">
-          <div class="ig-card-header">
-            <div class="ig-card-author">
-              <img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="mstcclub" class="ig-card-author-avatar">
-              <div class="ig-card-author-text">
-                <span>mstcclub</span>
-                <small>Studio Atelier</small>
-              </div>
-            </div>
-            <span class="ig-card-tag">Zero Plastic</span>
-          </div>
-          <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-image-box">
-            <img src="assets/pkg_08_kraft_bags_mic_doodle_mstcclub_bw.png" alt="Handcrafted recycled kraft paper bags with street art doodle" loading="lazy">
-          </a>
-          <div class="ig-card-body">
-            <p class="ig-caption">
-              <b>mstcclub</b>Every single order packed by hand in 100% recycled kraft with original hand-drawn street art doodles and stamped paw marks. Zero single-use plastics, always.
-              <span class="tags">#SustainableStreetwear #ZeroPlastic #KraftPackaging #Artisan #EcoFashion</span>
-            </p>
-            <div class="ig-card-footer">
-              <span class="ig-card-date">Studio Dispatch</span>
-              <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-view-link">View Post ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Post Card 3: The Qaaf Flagship Stockist -->
-        <article class="ig-card">
-          <div class="ig-card-header">
-            <div class="ig-card-author">
-              <img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="mstcclub" class="ig-card-author-avatar">
-              <div class="ig-card-author-text">
-                <span>mstcclub</span>
-                <small>The Qaaf Boutique</small>
-              </div>
-            </div>
-            <span class="ig-card-tag">Flagship Stockist</span>
-          </div>
-          <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-image-box">
-            <img src="assets/retail_01_the_qaaf_boutique_display.png" alt="Must Save The Cat display inside The Qaaf concept store" loading="lazy">
-          </a>
-          <div class="ig-card-body">
-            <p class="ig-caption">
-              <b>mstcclub</b>Batch 01 is available in person at @theqaaf concept boutique (ذا قاف · est. 2015) in Zamalek & New Cairo. Feel the 200N combed cotton density before you buy.
-              <span class="tags">#TheQaaf #CairoBoutique #ConceptStore #EgyptianStreetwear #CairoDesign</span>
-            </p>
-            <div class="ig-card-footer">
-              <span class="ig-card-date">Retail Exhibition</span>
-              <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-view-link">View Post ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Post Card 4: Ginger Rescue Cat & 200N Combed Cotton -->
-        <article class="ig-card">
-          <div class="ig-card-header">
-            <div class="ig-card-author">
-              <img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="mstcclub" class="ig-card-author-avatar">
-              <div class="ig-card-author-text">
-                <span>mstcclub</span>
-                <small>Rescue Shelter</small>
-              </div>
-            </div>
-            <span class="ig-card-tag">Cat Approved</span>
-          </div>
-          <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-image-box">
-            <img src="assets/shoot_10_ginger_cat_loving_mstc_socks.png" alt="Ginger rescue cat resting chin comfortably on MSTC jacquard socks" loading="lazy">
-          </a>
-          <div class="ig-card-body">
-            <p class="ig-caption">
-              <b>mstcclub</b>Rescue shelter quality inspection. Ultra-dense 200N jacquard combed cotton is soft enough for feline naps and tough enough for city pavements.
-              <span class="tags">#MustSaveTheCat #CatRescue #UKCats #JacquardKnit #CombedCotton</span>
-            </p>
-            <div class="ig-card-footer">
-              <span class="ig-card-date">Rescue Shelter</span>
-              <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-view-link">View Post ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Post Card 5: Cairo Cat Street Art & Cultural Heritage -->
-        <article class="ig-card">
-          <div class="ig-card-header">
-            <div class="ig-card-author">
-              <img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="mstcclub" class="ig-card-author-avatar">
-              <div class="ig-card-author-text">
-                <span>mstcclub</span>
-                <small>Cairo Street Art</small>
-              </div>
-            </div>
-            <span class="ig-card-tag">Original Art</span>
-          </div>
-          <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-image-box">
-            <img src="assets/art_09_ramadan_kareem_cairo_cat.png" alt="Original street art illustration celebrating Cairo cats and cultural heritage" loading="lazy">
-          </a>
-          <div class="ig-card-body">
-            <p class="ig-caption">
-              <b>mstcclub</b>Original artwork celebrating the historic bond between Cairo's urban street cats and Egyptian cultural heritage. Every sock design begins as hand-sketched artwork.
-              <span class="tags">#CairoStreetArt #EgyptianCats #UrbanArt #CulturalHeritage #MSTC</span>
-            </p>
-            <div class="ig-card-footer">
-              <span class="ig-card-date">Original Artwork</span>
-              <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-view-link">View Post ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Post Card 6: Market Spread & Denim Collection -->
-        <article class="ig-card">
-          <div class="ig-card-header">
-            <div class="ig-card-author">
-              <img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="mstcclub" class="ig-card-author-avatar">
-              <div class="ig-card-author-text">
-                <span>mstcclub</span>
-                <small>Pop-Up Exhibition</small>
-              </div>
-            </div>
-            <span class="ig-card-tag">Collection Spread</span>
-          </div>
-          <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-image-box">
-            <img src="assets/shoot_11_denim_jacket_market_spread.png" alt="Pop-up exhibition spread across vintage denim jacket" loading="lazy">
-          </a>
-          <div class="ig-card-body">
-            <p class="ig-caption">
-              <b>mstcclub</b>Pop-up collection spread ready for dispatch. 200-needle density ensures jacquard artwork never distorts when worn, with reinforced heel and toe cushioning.
-              <span class="tags">#MustSaveTheCat #StreetwearUK #PopUpMarket #Craftsmanship #SockGame</span>
-            </p>
-            <div class="ig-card-footer">
-              <span class="ig-card-date">Studio Flatlay</span>
-              <a href="https://www.instagram.com/mstcclub/" target="_blank" rel="noopener" class="ig-card-view-link">View Post ↗</a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
 
 
 <!-- 10 REVIEWS -->
@@ -3728,17 +3536,9 @@ if (reelVideo && reelMuteToggle) {
     (function () {
       /**
        * MSTC STORE INTEGRATION CONFIGURATION
-       * Set your Behold.so feed URL or Trustpilot Business Unit ID here when ready.
+       * Set your Trustpilot Business Unit ID here when ready.
        */
       window.MSTC_INTEGRATION_CONFIG = {
-        // Instagram Integration Settings:
-        // Option 1: Leave blank to use the high-res studio campaign fallback (recommended until Behold.so token is added).
-        // Option 2: Add your Behold.so JSON Feed URL (e.g., "https://feeds.behold.so/YOUR_FEED_ID").
-        beholdFeedUrl: "",
-
-        // Option 3: Or provide official Instagram post permalinks to embed via Instagram oEmbed:
-        instagramPostUrls: [],
-
         // Trustpilot Integration Settings:
         // Once claimed at business.trustpilot.com, paste your 24-character hexadecimal Business Unit ID:
         // Example: "65f01a2b3c4d5e6f7a8b9c0d"
@@ -3770,68 +3570,7 @@ if (reelVideo && reelMuteToggle) {
         document.head.appendChild(tpScript);
       }
 
-      // 2. Initialize Instagram Feed (Behold.so JSON Feed or Studio Verified Fallback)
-      function initInstagramFeed() {
-        var cfg = window.MSTC_INTEGRATION_CONFIG;
-        var feedContainer = document.getElementById("mstc-instagram-feed");
-        if (!feedContainer) return;
-
-        // If a Behold.so JSON feed URL is configured, fetch live posts
-        if (cfg.beholdFeedUrl && cfg.beholdFeedUrl.trim().length > 0) {
-          fetch(cfg.beholdFeedUrl)
-            .then(function (res) { return res.json(); })
-            .then(function (posts) {
-              if (Array.isArray(posts) && posts.length > 0) {
-                renderBeholdFeed(posts.slice(0, 6), feedContainer);
-              }
-            })
-            .catch(function (err) {
-              console.warn("[MSTC Instagram] Behold feed failed, using verified studio fallback:", err);
-            });
-        }
-      }
-
-      function renderBeholdFeed(posts, container) {
-        var html = posts.map(function (post) {
-          var mediaUrl = post.mediaUrl || post.thumbnailUrl || "assets/logo_06_mstc_badge_original_yellow_black_transparent.png";
-          var permalink = post.permalink || "https://www.instagram.com/mstcclub/";
-          var caption = post.caption || "Must Save The Cat campaign photo";
-          var dateStr = post.timestamp ? new Date(post.timestamp).toLocaleDateString("en-GB", { month: "short", day: "numeric", year: "numeric" }) : "Live on Instagram";
-
-          return (
-            '<article class="ig-card">' +
-              '<div class="ig-card-header">' +
-                '<div class="ig-card-author">' +
-                  '<img src="assets/logo_06_mstc_badge_original_yellow_black_transparent.png" alt="mstcclub" class="ig-card-author-avatar">' +
-                  '<div class="ig-card-author-text">' +
-                    '<span>mstcclub</span>' +
-                    '<small>Live Feed</small>' +
-                  '</div>' +
-                '</div>' +
-                '<span class="ig-card-tag">Instagram Live</span>' +
-              '</div>' +
-              '<a href="' + permalink + '" target="_blank" rel="noopener" class="ig-card-image-box">' +
-                '<img src="' + mediaUrl + '" alt="MSTC Instagram Post" loading="lazy">' +
-              '</a>' +
-              '<div class="ig-card-body">' +
-                '<p class="ig-caption"><b>mstcclub</b> ' + escapeHtml(caption.slice(0, 150)) + (caption.length > 150 ? '...' : '') + '</p>' +
-                '<div class="ig-card-footer">' +
-                  '<span class="ig-card-date">' + dateStr + '</span>' +
-                  '<a href="' + permalink + '" target="_blank" rel="noopener" class="ig-card-view-link">View on Instagram ↗</a>' +
-                '</div>' +
-              '</div>' +
-            '</article>'
-          );
-        }).join("");
-
-        container.innerHTML = html;
-      }
-
-      function escapeHtml(text) {
-        return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      }
-
-      // 3. Initialize Community Photo Wall with Verified Real Assets
+      // 2. Initialize Community Photo Wall with Verified Real Assets
       function initPhotoWall() {
         var wallContainer = document.getElementById("wall");
         if (!wallContainer) return;
@@ -3854,12 +3593,10 @@ if (reelVideo && reelMuteToggle) {
       if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", function () {
           initTrustpilot();
-          initInstagramFeed();
           initPhotoWall();
         });
       } else {
         initTrustpilot();
-        initInstagramFeed();
         initPhotoWall();
       }
     })();
